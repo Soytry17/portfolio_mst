@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { formspreeId } from "@/lib/data";
 
 type Status = "idle" | "submitting" | "success" | "error";
 
@@ -17,7 +16,7 @@ export default function ContactForm() {
     e.preventDefault();
     setStatus("submitting");
     try {
-      const res = await fetch(`https://formspree.io/f/${formspreeId}`, {
+      const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify(form),

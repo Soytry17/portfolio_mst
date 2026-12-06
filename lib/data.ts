@@ -257,9 +257,6 @@ export const languages = [
   { name: "Korean", flag: "🇰🇷", level: "Basic" },
 ];
 
-// Sign up free at formspree.io → New Form → copy your form ID here
-export const formspreeId = "YOUR_FORM_ID";
-
 export const testimonials = [
   {
     quote:
