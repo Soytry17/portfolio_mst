@@ -5,7 +5,7 @@ import Image from "next/image";
 import { profile, languages } from "@/lib/data";
 
 export default function ProfileCard() {
-  const [photoUrl, setPhotoUrl] = useState<string>("/profile.jpg");
+  const [photoUrl, setPhotoUrl] = useState<string>("/Professional_Portrait.png");
   const inputRef = useRef<HTMLInputElement>(null);
 
   const handleFile = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -34,7 +34,7 @@ export default function ProfileCard() {
             src={photoUrl}
             alt="MEY Soytry"
             fill
-            className="object-cover"
+            className="object-cover object-[center_18%]"
           />
         ) : (
           <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 group-hover:bg-white/[0.03] transition-colors duration-200">

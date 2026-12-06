@@ -25,7 +25,7 @@ export default function Contact() {
           </h2>
 
           <p className="text-[16px] leading-[1.8] text-[#b0aea6] font-normal max-w-sm">
-            Open to Data Warehouse Administration Officer roles in Phnom Penh.
+            Data Warehouse Administration Officer at KB PRASAC Bank in Phnom Penh.
             Feel free to reach out.
           </p>
 

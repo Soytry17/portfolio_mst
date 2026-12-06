@@ -18,7 +18,7 @@ export default function SectionCards() {
       >
         {/* About Me */}
         <Card href="#about" icon={<UserIcon />} title="About Me">
-          Junior Core Banking at ChokChey Finance Plc — managing reports, building data pipelines for reporting, and warehouse projects.
+          Data Warehouse Administration Officer at KB PRASAC Bank — ETL from core banking into the warehouse, job monitoring, and daily and monthly reporting.
         </Card>
 
         {/* Education */}
@@ -28,7 +28,7 @@ export default function SectionCards() {
 
         {/* Experience */}
         <Card href="#experience" icon={<BriefIcon />} title="Experience">
-          Junior Core Banking at ChokChey Finance Plc · Frontend Team Lead at KSHRD (2025).
+          Data Warehouse Administration Officer at KB PRASAC Bank · Junior Core Banking at ChokChey Finance · Frontend Team Lead at KSHRD (2025).
         </Card>
 
         {/* Tech Stack */}

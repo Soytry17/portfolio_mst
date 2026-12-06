@@ -24,7 +24,7 @@ const dmSans = DM_Sans({
 export const metadata: Metadata = {
   title: "MEY Soytry - Portfolio",
   description:
-    "Portfolio of MEY Soytry — Data Warehouse Administration Officer from Phnom Penh, Cambodia. Warehouse pipelines in SQL, PostgreSQL, Snowflake, dbt, Airflow, and Power BI.",
+    "Portfolio of MEY Soytry — Data Warehouse Administration Officer at KB PRASAC Bank, Phnom Penh. Warehouse pipelines in SQL, PostgreSQL, Snowflake, dbt, Airflow, and Power BI.",
   keywords: [
     "MEY Soytry", "Mey Soytry", "Data Warehouse Administration Officer",
     "Data Warehouse", "ETL", "SQL", "PostgreSQL", "Snowflake", "dbt",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "MEY Soytry - Portfolio",
     description:
-      "Portfolio of MEY Soytry — Data Warehouse Administration Officer from Phnom Penh, Cambodia.",
+      "Portfolio of MEY Soytry — Data Warehouse Administration Officer at KB PRASAC Bank, Phnom Penh.",
     type: "website",
     url: "https://portfolio-mst-six.vercel.app",
     siteName: "MEY Soytry Portfolio",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "MEY Soytry - Portfolio",
     description:
-      "Portfolio of MEY Soytry — Data Warehouse Administration Officer from Phnom Penh, Cambodia.",
+      "Portfolio of MEY Soytry — Data Warehouse Administration Officer at KB PRASAC Bank, Phnom Penh.",
   },
 };
 

@@ -2,11 +2,11 @@ export const profile = {
   name: "MEY Soytry",
   role: "Data Warehouse Administration Officer",
   tagline: "Data Warehouse Administration Officer",
-  eyebrow: "Open to data warehouse roles · Phnom Penh, Cambodia",
-  bio: "Junior Core Banking at ChokChey Finance Plc. I work with core banking systems, manage reports, and build data pipelines for reporting. I also build warehouse pipelines in SQL, PostgreSQL, Snowflake, dbt, Airflow, and Power BI.",
-  aboutHeading: "Banking data, reports, and warehouses.",
+  eyebrow: "KB PRASAC Bank · Phnom Penh, Cambodia",
+  bio: "Data Warehouse Administration Officer at KB PRASAC Bank. I load core banking data into the warehouse, monitor ETL jobs, and support daily and monthly reporting. I also build warehouse pipelines in SQL, PostgreSQL, Snowflake, dbt, Airflow, and Power BI.",
+  aboutHeading: "Core banking data, loaded and reported.",
   aboutBody:
-    "I work on core banking data at ChokChey Finance Plc. I check Credit Bureau files, reconcile source and database counts in SQL, and trace mismatches before handoff. On my own projects I land the files, load the warehouse, model a star schema, schedule the pipeline, and check the report against the database.",
+    "At KB PRASAC Bank I administer the data warehouse. I set up ETL that captures changes from core banking, plan the load, and monitor jobs so the warehouse stays current. I write SQL for system testing and move core banking and channel data for daily and monthly reports. On my own projects I land the files, model a star schema, schedule the pipeline, and check the report against the database.",
   email: "meysoytry@gmail.com",
   phone: "+855 86 329 085",
   location: "Phnom Penh, Cambodia",
@@ -220,9 +220,20 @@ export const education = [
 
 export const experience = [
   {
+    title: "Data Warehouse Administration Officer",
+    company: "KB PRASAC Bank Plc. · Phnom Penh",
+    period: "Dec 2026 – Present",
+    description: "",
+    bullets: [
+      "Set up ETL that captures core banking changes and loads them into the data warehouse.",
+      "Plan ETL procedures and monitor data-loading jobs.",
+      "Write SQL for system testing and migrate core banking and channel data for daily and monthly reporting.",
+    ],
+  },
+  {
     title: "Junior Core Banking",
     company: "ChokChey Finance Plc · Phnom Penh",
-    period: "Feb 2026–Present",
+    period: "Feb 2026 – Nov 2026",
     description: "",
     bullets: [
       "Work with core banking systems and manage databases.",
